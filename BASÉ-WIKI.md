@@ -1,0 +1,2 @@
+Welcome to the big.data.EF.edu.pe wiki!
+[Bullying desde la condición de víctima, agresor y testigo en las clases de educación física de la Institución Educativa Primaria N° 40686 “Mi Divino Niño Jesús” Alto Selva Alegre Arequipa - 2018](http://tesis.unap.edu.pe/handle/UNAP/9443)
